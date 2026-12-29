@@ -1,8 +1,8 @@
-# Contribution pack: Mohamed Elbadry
+# Contribution pack: Mostafa Abbas
 
 Based on the team responsibility allocation stated in the original project README.
 
-**Assigned contribution area:** Performance metrics, waveform analysis, report and presentation
+**Assigned contribution area:** Register renaming, RAT, physical registers, ROB and policy C
 
 This archive groups relevant project files for review and collaboration. It is not an authorship record and does not prove that every included line was written by this member. Some integration, RTL, and trace files are shared across responsibilities and therefore appear in multiple packs.
 
