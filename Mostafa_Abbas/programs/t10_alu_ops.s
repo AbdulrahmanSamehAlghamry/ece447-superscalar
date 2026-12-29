@@ -1,0 +1,23 @@
+li r1,-20
+li r2,3
+add r3,r1,r2
+sub r4,r1,r2
+and r5,r1,r2
+or r6,r1,r2
+xor r7,r1,r2
+slt r8,r1,r2
+sll r9,r1,r2
+srl r10,r1,r2
+sra r11,r1,r2
+andi r12,r1,0xF0F0
+ori r13,r2,0x8000
+xori r14,r2,-1
+slti r15,r1,0
+slli r16,r2,30
+srli r17,r1,4
+srai r18,r1,4
+lui r19,0xABCD
+mul r20,r1,r1
+addi r0,r1,5
+add r21,r0,r0
+halt
