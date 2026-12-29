@@ -1,0 +1,9 @@
+# synthesis check of the core logic; memories are behavioural models (black boxes)
+read_verilog -sv -lib -Irtl rtl/memories.v
+read_verilog -sv -Irtl rtl/decoder.v rtl/alu.v rtl/fp_add.v rtl/fp_mul.v rtl/dep_check.v rtl/fu_pipe.v rtl/core_ss.v
+# reduced size keeps the run short; the RTL is the same
+chparam -set ROB_DEPTH 4 -set NUM_ALU 1 -set WINDOW 2 core_ss
+hierarchy -check -top core_ss
+proc
+check
+stat
